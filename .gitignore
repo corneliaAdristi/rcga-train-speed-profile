@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+slprj/
+
+# Outputs of main.m
+src/Solution.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
